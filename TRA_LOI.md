@@ -99,7 +99,7 @@ Không nhập nội dung và nhấn nút Lưu.
 
 **Kết quả mong đợi:**
 
--ết quả vẫn hiển thị "Chưa lưu nội dung" không lưu dữ liệu.
+- Kết quả vẫn hiển thị "Chưa lưu nội dung" không lưu dữ liệu.
 
 **Kết quả quan sát:**
 
