@@ -5,13 +5,8 @@
 - Sinh viên: Lê Hoàng Anh Tiên
 - Mã sinh viên: CDCNTT18A26
 - Lớp: CĐ - CNTT18A
-- Công cụ thực hiện: Expo Snack
-- Ngôn ngữ lập trình: JavaScript
-- Nền tảng: React Native
 
 ## 2. Giới thiệu ứng dụng
-
-Ứng dụng Ghi nhớ nhanh cho phép người dùng nhập, lưu và xóa nội dung văn bản.
 
 Các chức năng chính:
 - Nhập văn bản vào ô nhập liệu.
@@ -59,7 +54,6 @@ https://snack.expo.dev/
 
 ### Bước 3: Kiểm tra mã nguồn
 
-Kiểm tra các thành phần:
 - useState để quản lý dữ liệu.
 - TextInput để nhập nội dung.
 - Button để thực hiện chức năng Lưu và Xóa.
@@ -76,32 +70,21 @@ Kiểm tra các thành phần:
 1. Nhập nội dung vào ô văn bản.
 2. Nhấn nút Lưu.
 3. Kiểm tra kết quả hiển thị.
-4. Nhập nội dung chỉ có khoảng trắng và nhấn Lưu.
+4. Nhập khoảng trắng và nhấn Lưu.
 5. Kiểm tra kết quả cũ có được giữ nguyên không.
 6. Nhấn nút Xóa.
 7. Kiểm tra ô nhập và kết quả đã trở về trạng thái ban đầu.
 
 ## 6. Kiểm thử và ảnh minh chứng
 
-Các ảnh minh chứng được lưu trong thư mục evidence:
+- Minh chứng chức năng lưu nội dung.
+<img src="evidence/KetQua_Luu.png" width="500">
 
-- KetQua_Luu.png: Minh chứng chức năng lưu nội dung.
 - KetQua_Xoa.png: Minh chứng chức năng xóa nội dung.
+<img src="evidence/KetQua_Xoa.png" width="500">
 
 Các trường hợp kiểm thử:
-- T1: Nhập dữ liệu hợp lệ.
+- T1: Nhập dữ liệu.
 - T2: Nhập chuỗi rỗng.
-- T3: Nhập chuỗi chỉ có khoảng trắng.
+- T3: Nhập khoảng trắng.
 - T4: Nhấn nút Xóa.
-
-## 7. Nội dung trả lời
-
-Chi tiết phần phân tích yêu cầu, quản lý state, luồng xử lý, tình huống đầu vào không hợp lệ và giải thích lỗi được trình bày trong file TRA_LOI.md.
-
-## 8. Kết luận
-
-Ứng dụng Ghi nhớ nhanh được xây dựng bằng React Native trên môi trường Expo Snack.
-
-Ứng dụng đáp ứng các chức năng nhập, lưu và xóa nội dung. Đồng thời sử dụng useState để quản lý dữ liệu và cập nhật giao diện khi trạng thái thay đổi.
-
-Ứng dụng không cần API, đăng nhập hoặc cơ sở dữ liệu.
